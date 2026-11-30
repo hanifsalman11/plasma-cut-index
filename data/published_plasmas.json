@@ -1285,5 +1285,38 @@
     "pierce": 0.5,
     "kerf": 0.068,
     "date": "2026-11-29"
+  },
+  {
+    "plasma_name": "3/8-Inch (0.375\") 304 Stainless Steel on 60A CNC Plasma",
+    "slug": "38-inch-0375-304-stainless-steel-on-60a-cnc-plasma-ipm-kerf-pierce-calculator",
+    "title": "3/8-Inch (0.375\") 304 Stainless Steel on 60A CNC Plasma Cut Speed (IPM), Kerf, Pierce & Breaker Calculator (2026)",
+    "description": "Calculate exact CNC plasma cut speed (61 IPM @ 60A), pierce delay (0.5s), kerf width (0.068\"), THC voltage (130V), 6.7 SCFM air dryer, and 240V 50A breaker for 3/8-Inch (0.375\") 304 Stainless Steel on 60A CNC Plasma.",
+    "amps": 60,
+    "ipm": 61,
+    "pierce": 0.5,
+    "kerf": 0.068,
+    "date": "2026-11-30"
+  },
+  {
+    "plasma_name": "3/8-Inch (0.375\") 304 Stainless Steel on 65A CNC Plasma",
+    "slug": "38-inch-0375-304-stainless-steel-on-65a-cnc-plasma-ipm-kerf-pierce-calculator",
+    "title": "3/8-Inch (0.375\") 304 Stainless Steel on 65A CNC Plasma Cut Speed (IPM), Kerf, Pierce & Breaker Calculator (2026)",
+    "description": "Calculate exact CNC plasma cut speed (66 IPM @ 65A), pierce delay (0.5s), kerf width (0.068\"), THC voltage (130V), 6.7 SCFM air dryer, and 240V 50A breaker for 3/8-Inch (0.375\") 304 Stainless Steel on 65A CNC Plasma.",
+    "amps": 65,
+    "ipm": 66,
+    "pierce": 0.5,
+    "kerf": 0.068,
+    "date": "2026-11-30"
+  },
+  {
+    "plasma_name": "3/8-Inch (0.375\") 5052 / 6061 Aluminum on 45A CNC Plasma",
+    "slug": "38-inch-0375-5052-6061-aluminum-on-45a-cnc-plasma-ipm-kerf-pierce-calculator",
+    "title": "3/8-Inch (0.375\") 5052 / 6061 Aluminum on 45A CNC Plasma Cut Speed (IPM), Kerf, Pierce & Breaker Calculator (2026)",
+    "description": "Calculate exact CNC plasma cut speed (66 IPM @ 45A), pierce delay (0.5s), kerf width (0.068\"), THC voltage (130V), 6.0 SCFM air dryer, and 240V 30A breaker for 3/8-Inch (0.375\") 5052 / 6061 Aluminum on 45A CNC Plasma.",
+    "amps": 45,
+    "ipm": 66,
+    "pierce": 0.5,
+    "kerf": 0.068,
+    "date": "2026-11-30"
   }
 ]
