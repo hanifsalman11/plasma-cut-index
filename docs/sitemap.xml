@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://hanifsalman11.github.io/plasma-cut-index/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -771,6 +771,12 @@
   <url>
     <loc>https://hanifsalman11.github.io/plasma-cut-index/12-inch-0500-5052-6061-aluminum-on-65a-cnc-plasma-ipm-kerf-pierce-calculator.html</loc>
     <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://hanifsalman11.github.io/plasma-cut-index/how-much-to-charge-cnc-plasma-cutting-ipm-kerf-pierce-calculator.html</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
